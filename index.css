@@ -1,0 +1,52 @@
+
+h2 {
+ display: none;
+}
+
+p{
+ text-align: center;
+}
+
+aside{
+ font-size: 19px;
+ padding: 0px 0;
+ text-align: center;
+ width: 100%;    
+}
+
+aside a{
+ color:rgb(0, 0, 0);
+ display: block;
+ padding: 5px 0;
+ text-decoration:none;
+ width: 50%;   
+}
+
+aside a:Hover{
+ background-color: rgb(20, 21, 20);
+ color: rgb(237, 15, 67);
+}
+
+.hero{
+ width:100%;
+ aspect-ratio: 16/9;
+ overflow: hidden;
+ position: relative;
+ display:flex ;
+ align-items: left;
+ justify-content: left;
+}
+
+.hero img{
+ width: 50%;
+ height: 100%;
+ object-fit: cover;
+ position: absolute;
+ inset: 0;
+}
+
+
+ 
+main+p {
+ margin-top: 10px;
+}
